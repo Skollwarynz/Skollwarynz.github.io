@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Networking Playground | DevSec CV</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <!-- Top Navigation -->
+      <nav class="top-nav">
+        <a href="../index.html">&larr; Back</a>
+      </nav>
+
+      <!-- Header Section -->
+      <header class="page-header">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+          "
+        >
+          <h1>Networking Playground</h1>
+          <span class="badge status-ongoing">ONGOING</span>
+        </div>
+        <p>Experimental Network Stack & Low-Level C Protocols</p>
+      </header>
+
+      <hr class="divider" />
+
+      <main class="project-detail-wrapper">
+        <!-- Technical Overview Banner -->
+        <section class="philosophy-manifesto" style="margin-bottom: 2rem">
+          <div class="manifesto-header">
+            <span class="manifesto-title">[PROJECT OVERVIEW]</span>
+            <span class="card-tag">Language: C</span>
+          </div>
+          <div class="manifesto-body">
+            <p>
+              An experimental repository focused on understanding computer
+              networks by implementing protocol mechanics and network components
+              from scratch in C. By interacting directly with sockets and
+              parsing headers byte-by-byte, theoretical networking rules are
+              turned into practical software.
+            </p>
+          </div>
+        </section>
+
+        <!-- The 6 Core Questions Grid -->
+        <section class="project-questions-grid">
+          <div class="project-card">
+            <span class="card-tag">1. Purpose</span>
+            <h3>Why was this project created?</h3>
+            <p>
+              To develop an intuitive, hands-on understanding of computer
+              networking by building protocols and servers rather than studying
+              abstract network diagrams.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">2. Theory</span>
+            <h3>Computer Science Concepts Taught</h3>
+            <p>
+              Socket programming, TCP/IP stack layers, UDP packet transmission,
+              HTTP protocol framing, raw sockets, byte-ordering (endianness),
+              packet parsing, routing logic.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">3. Stack</span>
+            <h3>Technologies Used</h3>
+            <p>
+              <strong>C (POSIX C standard)</strong>, Berkeley Sockets API, Linux
+              Network Stack, Wireshark, Netcat, GCC, Make.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">4. Takeaways</span>
+            <h3>What I Personally Learned</h3>
+            <p>
+              Understood memory serialization/deserialization across network
+              boundaries, socket file descriptor state management, and low-level
+              HTTP header handling.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">5. Community</span>
+            <h3>How Students Can Benefit</h3>
+            <p>
+              Provides lightweight, modular C examples demonstrating
+              client-server connections, packet structure construction, and
+              socket API usages without high-level wrappers.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">6. Future</span>
+            <h3>Future Roadmap</h3>
+            <p>
+              Build a non-blocking multi-threaded C HTTP/1.1 web server and
+              experiment with custom raw socket packet crafting for security
+              analysis.
+            </p>
+          </div>
+        </section>
+
+        <!-- Action Button -->
+        <div style="margin-top: 3rem; text-align: center">
+          <a
+            href="https://codeberg.org/Skollwarynz"
+            target="_blank"
+            rel="noopener"
+            class="card-action"
+            style="
+              display: inline-block;
+              padding: 0.75rem 1.5rem;
+              background: var(--card-bg);
+              border: 1px solid var(--accent-color);
+              border-radius: 6px;
+            "
+          >
+            View Repository Node on Codeberg &#8599;
+          </a>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skollcheck | DevSec CV</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <!-- Top Navigation -->
+      <nav class="top-nav">
+        <a href="../index.html">&larr; Back</a>
+      </nav>
+
+      <!-- Header Section -->
+      <header class="page-header">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+          "
+        >
+          <h1>Skollcheck</h1>
+          <span class="badge status-ongoing">ONGOING</span>
+        </div>
+        <p>CLI Productivity Application & Software Architecture Lab</p>
+      </header>
+
+      <hr class="divider" />
+
+      <main class="project-detail-wrapper">
+        <!-- Technical Overview Banner -->
+        <section class="philosophy-manifesto" style="margin-bottom: 2rem">
+          <div class="manifesto-header">
+            <span class="manifesto-title">[PROJECT OVERVIEW]</span>
+            <span class="card-tag">Language: C</span>
+          </div>
+          <div class="manifesto-body">
+            <p>
+              Skollcheck is a long-term software engineering project used to
+              study how medium-sized C applications should be organized from
+              scratch. Instead of focusing solely on algorithms or security
+              exploits, the objective is learning how to design robust,
+              maintainable, and clean production-quality software.
+            </p>
+          </div>
+        </section>
+
+        <!-- The 6 Core Questions Grid -->
+        <section class="project-questions-grid">
+          <div class="project-card">
+            <span class="card-tag">1. Purpose</span>
+            <h3>Why was this project created?</h3>
+            <p>
+              To bridge the gap between small academic C scripts and real-world
+              software architecture. It serves as a continuous testbed for
+              modular project design, memory safety, and configuration
+              management.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">2. Theory</span>
+            <h3>Computer Science Concepts Taught</h3>
+            <p>
+              Modular architecture, project organization, dynamic memory
+              management, JSON parsing, POSIX CLI interfaces, structured error
+              handling, build systems (Make/CMake), and dynamic data structures.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">3. Stack</span>
+            <h3>Technologies Used</h3>
+            <p>
+              <strong>C (C11 standard)</strong>, GCC/Clang compilers, Valgrind
+              (memory leak detection), GDB, JSON-C parsing library, POSIX getopt
+              API.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">4. Takeaways</span>
+            <h3>What I Personally Learned</h3>
+            <p>
+              Deepened manual memory allocation management, learned how to
+              structure clean header dependencies without circular includes, and
+              built robust CLI argument parsing logic from first principles.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">5. Community</span>
+            <h3>How Students Can Benefit</h3>
+            <p>
+              Serves as a clean, real-world reference code base showing how to
+              structure C projects using headers, modules, dynamic arrays, and
+              configuration parsers without bloat.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">6. Future</span>
+            <h3>Future Roadmap</h3>
+            <p>
+              Implement encrypted local state storage, build an interactive
+              ncurses-based Terminal UI (TUI), and add automated unit testing
+              frameworks.
+            </p>
+          </div>
+        </section>
+
+        <!-- Action Button -->
+        <div style="margin-top: 3rem; text-align: center">
+          <a
+            href="https://codeberg.org/Skollwarynz"
+            target="_blank"
+            rel="noopener"
+            class="card-action"
+            style="
+              display: inline-block;
+              padding: 0.75rem 1.5rem;
+              background: var(--card-bg);
+              border: 1px solid var(--accent-color);
+              border-radius: 6px;
+            "
+          >
+            View Repository Node on Codeberg &#8599;
+          </a>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skollfetch | DevSec CV</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <!-- Top Navigation -->
+      <nav class="top-nav">
+        <a href="../index.html">&larr; Back</a>
+      </nav>
+
+      <!-- Header Section -->
+      <header class="page-header">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+          "
+        >
+          <h1>Skollfetch</h1>
+          <span class="badge status-ongoing">ONGOING</span>
+        </div>
+        <p>System Information Utility & Linux Kernel Interface Explorer</p>
+      </header>
+
+      <hr class="divider" />
+
+      <main class="project-detail-wrapper">
+        <!-- Technical Overview Banner -->
+        <section class="philosophy-manifesto" style="margin-bottom: 2rem">
+          <div class="manifesto-header">
+            <span class="manifesto-title">[PROJECT OVERVIEW]</span>
+            <span class="card-tag">Language: C</span>
+          </div>
+          <div class="manifesto-body">
+            <p>
+              Skollfetch is a lightweight system information utility written in
+              C. Unlike bloated system fetch tools, its primary goal is
+              educational: directly querying the Linux virtual filesystem
+              (<code>/proc</code>) and low-level kernel interfaces to inspect
+              machine state without external dependencies.
+            </p>
+          </div>
+        </section>
+
+        <!-- The 6 Core Questions Grid -->
+        <section class="project-questions-grid">
+          <div class="project-card">
+            <span class="card-tag">1. Purpose</span>
+            <h3>Why was this project created?</h3>
+            <p>
+              To understand how the Linux kernel exposes real-time operational
+              data (CPU, memory, uptime, processes) to user-space applications
+              through virtual files.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">2. Theory</span>
+            <h3>Computer Science Concepts Taught</h3>
+            <p>
+              The <code>/proc</code> virtual filesystem, Linux kernel user-space
+              interfaces, file parsing efficiency, POSIX string manipulation,
+              ANSI escape sequences, and terminal color rendering.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">3. Stack</span>
+            <h3>Technologies Used</h3>
+            <p>
+              <strong>C (C11 standard)</strong>, Linux Syscalls, POSIX I/O APIs,
+              GCC/Clang, Make.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">4. Takeaways</span>
+            <h3>What I Personally Learned</h3>
+            <p>
+              Discovered how to efficiently read and parse stream-based kernel
+              pseudo-files without memory leaks, mastering formatted terminal
+              output control with custom ANSI codes.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">5. Community</span>
+            <h3>How Students Can Benefit</h3>
+            <p>
+              Provides a clean, minimalist educational codebase illustrating how
+              Linux system tools communicate directly with OS kernels without
+              relying on heavy third-party libraries.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">6. Future</span>
+            <h3>Future Roadmap</h3>
+            <p>
+              Add custom JSON/plain-text output flags for scripting integration
+              and build native status-bar integration modules for
+              <strong>SkollRice</strong>.
+            </p>
+          </div>
+        </section>
+
+        <!-- Action Button -->
+        <div style="margin-top: 3rem; text-align: center">
+          <a
+            href="https://codeberg.org/Skollwarynz"
+            target="_blank"
+            rel="noopener"
+            class="card-action"
+            style="
+              display: inline-block;
+              padding: 0.75rem 1.5rem;
+              background: var(--card-bg);
+              border: 1px solid var(--accent-color);
+              border-radius: 6px;
+            "
+          >
+            View Repository Node on Codeberg &#8599;
+          </a>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

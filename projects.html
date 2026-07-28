@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Nested Knowledge Architecture</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <nav class="top-nav">
+        <a href="index.html">&larr; Back</a>
+      </nav>
+
+      <header class="page-header text-center">
+        <h1>
+          An Interactive Mapping of Computer Science Disciplines & Knowledge
+          Flows
+        </h1>
+        <p>
+          Atlante dei progetti interconnessi con collegamenti ortogonali e
+          percorsi accademici.
+        </p>
+      </header>
+
+      <div class="map-wrapper">
+        <div class="map-container" style="min-height: 1150px; width: 1100px">
+          <!-- SVG Connections Layer con linee ortogonali/squadrate -->
+          <svg class="lines-layer">
+            <defs>
+              <marker
+                id="arrow"
+                viewBox="0 0 10 10"
+                refX="5"
+                refY="5"
+                markerWidth="6"
+                markerHeight="6"
+                orient="auto-start-reverse"
+              >
+                <path d="M 0 0 L 10 5 L 0 10 z" fill="#8b949e" />
+              </marker>
+            </defs>
+
+            <!-- Formal Methods -> Compiler Design (Verticale dritta) -->
+            <path
+              d="M 550 130 L 550 185"
+              fill="none"
+              stroke="#484f58"
+              stroke-width="2"
+              marker-end="url(#arrow)"
+            />
+
+            <!-- Compiler Design -> C Programming (Verticale dritta) -->
+            <path
+              d="M 550 340 L 550 440"
+              fill="none"
+              stroke="#484f58"
+              stroke-width="2"
+              marker-end="url(#arrow)"
+            />
+
+            <!-- C Programming -> Algorithms (Squadrata a sinistra) -->
+            <path
+              d="M 440 490 L 370 490 L 370 490 L 330 490"
+              fill="none"
+              stroke="#484f58"
+              stroke-width="2"
+              marker-end="url(#arrow)"
+            />
+
+            <!-- C Programming -> Systems Programming (Squadrata a destra) -->
+            <path
+              d="M 710 490 L 750 490"
+              fill="none"
+              stroke="#484f58"
+              stroke-width="2"
+              marker-end="url(#arrow)"
+            />
+
+            <!-- Diramazioni inferiori squadrate dai blocchi centrali verso Networking, Binary Exploitation, Linux Ecosystem -->
+            <path
+              d="M 550 580 L 550 700 L 240 700 L 240 820"
+              fill="none"
+              stroke="#484f58"
+              stroke-width="2"
+              stroke-dasharray="4"
+              marker-end="url(#arrow)"
+            />
+            <path
+              d="M 550 580 L 550 820"
+              fill="none"
+              stroke="#484f58"
+              stroke-width="2"
+              stroke-dasharray="4"
+              marker-end="url(#arrow)"
+            />
+            <path
+              d="M 550 580 L 550 700 L 860 700 L 860 820"
+              fill="none"
+              stroke="#484f58"
+              stroke-width="2"
+              stroke-dasharray="4"
+              marker-end="url(#arrow)"
+            />
+
+            <!-- Convergenza finale squadrata verso Courses -->
+            <path
+              d="M 550 990 L 550 1020 L 550 1020 L 550 1050"
+              fill="none"
+              stroke="#484f58"
+              stroke-width="2"
+              stroke-dasharray="4"
+              marker-end="url(#arrow)"
+            />
+          </svg>
+
+          <!-- BLOCCO 1: Formal Methods -->
+          <div
+            class="node root-node"
+            id="n-formal"
+            style="top: 20px; left: 390px; width: 320px"
+          >
+            <div class="tag root">FORMAL METHODS</div>
+            <div style="font-weight: bold; margin-bottom: 8px; color: #fff">
+              Formal Verification
+            </div>
+            <a
+              href="courses.html"
+              style="
+                display: block;
+                background: rgba(224, 108, 117, 0.15);
+                border: 1px solid #e06c75;
+                padding: 6px 10px;
+                border-radius: 4px;
+                color: #e06c75;
+                font-size: 0.85rem;
+                font-family: var(--font-mono);
+              "
+            >
+              Formal Verification Repo
+            </a>
+          </div>
+
+          <!-- BLOCCO 2: Compiler Design -->
+          <div
+            class="node"
+            id="n-compiler"
+            style="top: 185px; left: 390px; width: 320px"
+          >
+            <div class="tag">REG_03</div>
+            <div style="font-weight: bold; margin-bottom: 8px; color: #fff">
+              Compiler Design
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 6px">
+              <a
+                href="courses.html"
+                style="
+                  background: rgba(224, 108, 117, 0.15);
+                  border: 1px solid #e06c75;
+                  padding: 6px 10px;
+                  border-radius: 4px;
+                  color: #e06c75;
+                  font-size: 0.85rem;
+                  font-family: var(--font-mono);
+                "
+              >
+                Toy Compiler
+              </a>
+              <a
+                href="courses.html"
+                style="
+                  background: rgba(224, 108, 117, 0.15);
+                  border: 1px solid #e06c75;
+                  padding: 6px 10px;
+                  border-radius: 4px;
+                  color: #e06c75;
+                  font-size: 0.85rem;
+                  font-family: var(--font-mono);
+                "
+              >
+                Decompiler Engine
+              </a>
+            </div>
+          </div>
+
+          <!-- BLOCCO 3: Algorithms -->
+          <div
+            class="node"
+            id="n-algos"
+            style="top: 440px; left: 60px; width: 270px"
+          >
+            <div class="tag">REG_05</div>
+            <div style="font-weight: bold; margin-bottom: 8px; color: #fff">
+              Algorithms
+            </div>
+            <a
+              href="courses.html"
+              style="
+                display: block;
+                background: rgba(210, 150, 100, 0.15);
+                border: 1px solid #d19a66;
+                padding: 6px 10px;
+                border-radius: 4px;
+                color: #d19a66;
+                font-size: 0.85rem;
+                font-family: var(--font-mono);
+              "
+            >
+              Data Structures Repo
+            </a>
+          </div>
+
+          <!-- BLOCCO 4: C Programming (VERDE PER BACHELOR'S DEGREE) -->
+          <div
+            class="node root-node"
+            id="n-cprog"
+            style="top: 440px; left: 390px; width: 320px"
+          >
+            <div class="tag root">ROOT FOUNDATION</div>
+            <div
+              style="
+                font-weight: bold;
+                color: #fff;
+                font-size: 1.1rem;
+                margin-bottom: 2px;
+              "
+            >
+              C Programming
+            </div>
+            <div
+              style="
+                font-size: 0.75rem;
+                color: var(--text-muted);
+                margin-bottom: 8px;
+              "
+            >
+              Computer Science Core
+            </div>
+            <a
+              href="courses.html"
+              style="
+                display: block;
+                background: rgba(152, 195, 121, 0.15);
+                border: 1px solid #98c379;
+                padding: 6px 10px;
+                border-radius: 4px;
+                color: #98c379;
+                font-size: 0.85rem;
+                font-family: var(--font-mono);
+              "
+            >
+              Bachelor Thesis
+            </a>
+          </div>
+
+          <!-- BLOCCO 5: Systems Programming -->
+          <div
+            class="node"
+            id="n-systems"
+            style="top: 440px; left: 750px; width: 290px"
+          >
+            <div class="tag">REG_01</div>
+            <div style="font-weight: bold; margin-bottom: 8px; color: #fff">
+              Systems Programming
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 6px">
+              <a
+                href="courses.html"
+                style="
+                  background: rgba(210, 150, 100, 0.15);
+                  border: 1px solid #d19a66;
+                  padding: 6px 10px;
+                  border-radius: 4px;
+                  color: #d19a66;
+                  font-size: 0.85rem;
+                  font-family: var(--font-mono);
+                "
+              >
+                Skollcheck
+              </a>
+              <a
+                href="courses.html"
+                style="
+                  background: rgba(210, 150, 100, 0.15);
+                  border: 1px solid #d19a66;
+                  padding: 6px 10px;
+                  border-radius: 4px;
+                  color: #d19a66;
+                  font-size: 0.85rem;
+                  font-family: var(--font-mono);
+                "
+              >
+                Kilo Skroll
+              </a>
+              <a
+                href="courses.html"
+                style="
+                  background: rgba(224, 108, 117, 0.15);
+                  border: 1px solid #e06c75;
+                  padding: 6px 10px;
+                  border-radius: 4px;
+                  color: #e06c75;
+                  font-size: 0.85rem;
+                  font-family: var(--font-mono);
+                "
+              >
+                Skollfetch
+              </a>
+            </div>
+          </div>
+
+          <!-- BLOCCO 6: Networking -->
+          <div
+            class="node"
+            id="n-net"
+            style="top: 820px; left: 110px; width: 260px"
+          >
+            <div class="tag">NET_01</div>
+            <div style="font-weight: bold; margin-bottom: 8px; color: #fff">
+              Networking
+            </div>
+            <a
+              href="courses.html"
+              style="
+                display: block;
+                background: rgba(224, 108, 117, 0.15);
+                border: 1px solid #e06c75;
+                padding: 6px 10px;
+                border-radius: 4px;
+                color: #e06c75;
+                font-size: 0.85rem;
+                font-family: var(--font-mono);
+              "
+            >
+              Networking Playground
+            </a>
+          </div>
+
+          <!-- BLOCCO 7: Binary Exploitation -->
+          <div
+            class="node"
+            id="n-binexp"
+            style="top: 820px; left: 420px; width: 260px"
+          >
+            <div class="tag">REG_02</div>
+            <div style="font-weight: bold; margin-bottom: 8px; color: #fff">
+              Binary Exploitation
+            </div>
+            <a
+              href="courses.html"
+              style="
+                display: block;
+                background: rgba(210, 150, 100, 0.15);
+                border: 1px solid #d19a66;
+                padding: 6px 10px;
+                border-radius: 4px;
+                color: #d19a66;
+                font-size: 0.85rem;
+                font-family: var(--font-mono);
+              "
+            >
+              ROP Tower (Baki)
+            </a>
+          </div>
+
+          <!-- BLOCCO 8: Linux Ecosystem -->
+          <div
+            class="node"
+            id="n-linux"
+            style="top: 820px; left: 730px; width: 260px"
+          >
+            <div class="tag">REG_06</div>
+            <div style="font-weight: bold; margin-bottom: 8px; color: #fff">
+              Linux Ecosystem
+            </div>
+            <a
+              href="courses.html"
+              style="
+                display: block;
+                background: rgba(224, 108, 117, 0.15);
+                border: 1px solid #e06c75;
+                padding: 6px 10px;
+                border-radius: 4px;
+                color: #e06c75;
+                font-size: 0.85rem;
+                font-family: var(--font-mono);
+              "
+            >
+              SkollRice & Dotfiles
+            </a>
+          </div>
+
+          <!-- DESTINAZIONE FINALE (Colore Verde coerente e link a courses.html) -->
+          <div
+            class="node final-node"
+            id="n-edu"
+            style="top: 1050px; left: 390px; width: 320px; text-align: center"
+          >
+            <div class="tag final">FINAL DESTINATION</div>
+            <a
+              href="courses.html"
+              style="
+                display: block;
+                background: rgba(152, 195, 121, 0.15);
+                border: 1px solid #98c379;
+                padding: 8px 10px;
+                border-radius: 4px;
+                color: #98c379;
+                font-weight: bold;
+                font-family: var(--font-mono);
+              "
+            >
+              Educational Open Source / Courses
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

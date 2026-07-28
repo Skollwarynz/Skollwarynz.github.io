@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kiloskroll | DevSec CV</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <!-- Top Navigation -->
+      <nav class="top-nav">
+        <a href="../index.html">&larr; Back</a>
+      </nav>
+
+      <!-- Header Section -->
+      <header class="page-header">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+          "
+        >
+          <h1>Kiloskroll</h1>
+          <span class="badge status-ongoing">ONGOING</span>
+        </div>
+        <p>Terminal Text Editor & Interactive UI Engine</p>
+      </header>
+
+      <hr class="divider" />
+
+      <main class="project-detail-wrapper">
+        <!-- Technical Overview Banner -->
+        <section class="philosophy-manifesto" style="margin-bottom: 2rem">
+          <div class="manifesto-header">
+            <span class="manifesto-title">[PROJECT OVERVIEW]</span>
+            <span class="card-tag">Language: C</span>
+          </div>
+          <div class="manifesto-body">
+            <p>
+              Kiloskroll is an educational terminal text editor written from
+              scratch in C, heavily inspired by modern educational editor
+              architectures (such as <i>kilo</i>). Implementing a text editor
+              from zero is one of the absolute best exercises to understand
+              low-level I/O, terminal control, and dynamic text buffer
+              structures.
+            </p>
+          </div>
+        </section>
+
+        <!-- The 6 Core Questions Grid -->
+        <section class="project-questions-grid">
+          <div class="project-card">
+            <span class="card-tag">1. Purpose</span>
+            <h3>Why was this project created?</h3>
+            <p>
+              To demystify how terminal applications handle raw keyboard input,
+              screen rendering, cursor navigation, and text buffer manipulation
+              without relying on high-level abstractions like
+              <code>ncurses</code>.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">2. Theory</span>
+            <h3>Computer Science Concepts Taught</h3>
+            <p>
+              Raw terminal I/O (<code>termios</code>), VT100/ANSI escape
+              sequences, dynamic memory management, text buffer data structures
+              (gap buffers / append buffers), file handling, screen redraw
+              optimization.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">3. Stack</span>
+            <h3>Technologies Used</h3>
+            <p>
+              <strong>C (POSIX C standard)</strong>, Termios interface, VT100
+              Escape Sequences, GCC/Clang, Valgrind.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">4. Takeaways</span>
+            <h3>What I Personally Learned</h3>
+            <p>
+              Gained complete control over terminal state flags (canonical vs
+              raw mode), low-level keyboard signal interception, and efficient
+              screen refreshing using custom write buffers to eliminate flicker.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">5. Community</span>
+            <h3>How Students Can Benefit</h3>
+            <p>
+              Serves as a step-by-step educational model showing how interactive
+              terminal software works behind the scenes, bridging the gap
+              between raw shell scripts and full TUI applications.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">6. Future</span>
+            <h3>Future Roadmap</h3>
+            <p>
+              Implement syntax highlighting for C/JSON/Markdown, multi-file tab
+              buffers, and basic string search/regex capabilities.
+            </p>
+          </div>
+        </section>
+
+        <!-- Action Button -->
+        <div style="margin-top: 3rem; text-align: center">
+          <a
+            href="https://codeberg.org/Skollwarynz"
+            target="_blank"
+            rel="noopener"
+            class="card-action"
+            style="
+              display: inline-block;
+              padding: 0.75rem 1.5rem;
+              background: var(--card-bg);
+              border: 1px solid var(--accent-color);
+              border-radius: 6px;
+            "
+          >
+            View Repository Node on Codeberg &#8599;
+          </a>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

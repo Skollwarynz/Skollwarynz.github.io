@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toy Compiler | DevSec CV</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <!-- Top Navigation -->
+      <nav class="top-nav">
+        <a href="../index.html">&larr; Back</a>
+      </nav>
+
+      <!-- Header Section -->
+      <header class="page-header">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+          "
+        >
+          <h1>Toy Programming Language Compiler</h1>
+          <span class="badge status-ongoing">ONGOING</span>
+        </div>
+        <p>Source-to-Binary Translation & Compiler Architecture Lab</p>
+      </header>
+
+      <hr class="divider" />
+
+      <main class="project-detail-wrapper">
+        <!-- Technical Overview Banner -->
+        <section class="philosophy-manifesto" style="margin-bottom: 2rem">
+          <div class="manifesto-header">
+            <span class="manifesto-title">[PROJECT OVERVIEW]</span>
+            <span class="card-tag">Language: C</span>
+          </div>
+          <div class="manifesto-body">
+            <p>
+              An original toy programming language built from scratch in C. The
+              language itself is intentionally simple: the goal is not to design
+              a new general-purpose language, but to deeply master every single
+              compilation phase from raw source code down to executable target
+              code.
+            </p>
+          </div>
+        </section>
+
+        <!-- The 6 Core Questions Grid -->
+        <section class="project-questions-grid">
+          <div class="project-card">
+            <span class="card-tag">1. Purpose</span>
+            <h3>Why was this project created?</h3>
+            <p>
+              To understand the mechanics of language translation and low-level
+              code generation, closing the knowledge gap between high-level
+              logic and native assembly instructions.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">2. Theory</span>
+            <h3>Computer Science Concepts Taught</h3>
+            <p>
+              Lexical Analysis (Tokenization), Parsing, Abstract Syntax Trees
+              (AST), Type Systems, Intermediate Representation (IR),
+              Optimization passes, and Assembly Code Generation.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">3. Stack</span>
+            <h3>Technologies Used</h3>
+            <p>
+              <strong>C (C11 standard)</strong>, Flex/Bison (or custom recursive
+              descent parser), GCC, Assembly (x86_64), Make.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">4. Takeaways</span>
+            <h3>What I Personally Learned</h3>
+            <p>
+              Learned how high-level abstractions (conditionals, loops,
+              variables) translate into stack frames, registers, and memory
+              addresses, which directly boosted my binary reverse engineering
+              capability.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">5. Community</span>
+            <h3>How Students Can Benefit</h3>
+            <p>
+              Offers a clean, accessible end-to-end compiler pipeline in C
+              without heavy abstraction layers, helping students grasp how
+              compilers build binaries step-by-step.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <span class="card-tag">6. Future</span>
+            <h3>Future Roadmap</h3>
+            <p>
+              Implement custom LLVM IR targeting, add basic constant-folding
+              optimization passes, and coordinate byte-level mappings with the
+              sister <strong>Decompiler</strong> project.
+            </p>
+          </div>
+        </section>
+
+        <!-- Sezione finale da inserire dentro ogni pagina di dettaglio progetto in projects/ -->
+        <section
+          class="knowledge-unlock-section"
+          style="
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px dashed var(--card-border);
+          "
+        >
+          <span class="card-tag">LEARNING PATH & PREREQUISITES</span>
+          <h3
+            style="
+              font-family: var(--font-mono);
+              color: #fff;
+              margin: 0.5rem 0 1rem 0;
+            "
+          >
+            What Knowledge Does This Project Unlock?
+          </h3>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+              gap: 1rem;
+            "
+          >
+            <div
+              style="
+                background: rgba(15, 20, 28, 0.6);
+                border: 1px solid var(--card-border);
+                padding: 1rem;
+                border-radius: 6px;
+              "
+            >
+              <span
+                style="
+                  font-family: var(--font-mono);
+                  font-size: 0.75rem;
+                  color: var(--accent-color);
+                "
+                >Prerequisite Knowledge</span
+              >
+              <p
+                style="
+                  font-size: 0.85rem;
+                  color: var(--text-main);
+                  margin-top: 0.4rem;
+                "
+              >
+                C Syntax & Fundamental Memory Allocation Concepts.
+              </p>
+            </div>
+
+            <div
+              style="
+                background: rgba(152, 195, 121, 0.05);
+                border: 1px solid rgba(152, 195, 121, 0.3);
+                padding: 1rem;
+                border-radius: 6px;
+              "
+            >
+              <span
+                style="
+                  font-family: var(--font-mono);
+                  font-size: 0.75rem;
+                  color: var(--accent-green);
+                "
+                >Next Unlocked Node</span
+              >
+              <p style="font-size: 0.85rem; color: #fff; margin-top: 0.4rem">
+                <a
+                  href="decompiler.html"
+                  style="color: var(--accent-green); text-decoration: underline"
+                  >Decompiler Engine & Binary Lifting &rarr;</a
+                >
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Action Button -->
+        <div style="margin-top: 3rem; text-align: center">
+          <a
+            href="https://codeberg.org/Skollwarynz"
+            target="_blank"
+            rel="noopener"
+            class="card-action"
+            style="
+              display: inline-block;
+              padding: 0.75rem 1.5rem;
+              background: var(--card-bg);
+              border: 1px solid var(--accent-color);
+              border-radius: 6px;
+            "
+          >
+            View Repository Node on Codeberg &#8599;
+          </a>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
