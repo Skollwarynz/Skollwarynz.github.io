@@ -577,3 +577,139 @@ a {
   top: 770px;
   left: 680px;
 }
+/* ==========================================================================
+   CV DOWNLOAD BUTTON & TIMELINE ORIZZONTALE FIXES
+   ========================================================================== */
+.cv-download-container {
+  margin-top: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.cv-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent-color);
+  background: rgba(97, 175, 239, 0.08);
+  border: 1px solid rgba(97, 175, 239, 0.3);
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.cv-download-btn:hover {
+  background: rgba(97, 175, 239, 0.2);
+  border-color: var(--accent-color);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.cv-icon {
+  font-size: 0.85rem;
+}
+
+.academic-timeline-horiz {
+  position: relative;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  padding-left: 0.5rem; /* Fix: distanzia il primo pallino dal bordo sinistro */
+  padding-right: 0.5rem;
+  border-top: 1px solid var(--card-border);
+}
+
+/* La linea continua orizzontale */
+.timeline-track {
+  position: absolute;
+  top: 1.5rem;
+  left: 0.75rem; /* Align con i pallini */
+  right: 0.75rem;
+  height: 1px;
+  background-color: var(--card-border-hover);
+  z-index: 1;
+}
+
+.timeline-nodes-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.timeline-step {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.node-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--bg-color);
+  border: 1px solid var(--accent-color);
+  margin-bottom: 0.75rem;
+  transition: all 0.2s ease;
+}
+
+.active-step .node-dot {
+  background-color: var(--accent-color);
+  box-shadow: 0 0 8px rgba(97, 175, 239, 0.4);
+}
+
+.node-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.step-status {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.status-active {
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+.node-info strong {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.node-info em {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-style: normal;
+}
+
+@media (max-width: 768px) {
+  .academic-timeline-horiz {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .timeline-track {
+    display: none;
+  }
+  .timeline-nodes-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .timeline-step {
+    flex-direction: row;
+    gap: 0.75rem;
+    align-items: flex-start;
+  }
+  .node-dot {
+    margin-top: 0.25rem;
+    margin-bottom: 0;
+  }
+}

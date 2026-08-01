@@ -3,96 +3,175 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Developer & Security CV | Portfolio Hub</title>
+    <title>Skollwarynz | Software Engineer & Security Researcher</title>
+
+    <!-- Open Graph / Anteprima Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://skollwarynz.github.io/" />
+    <meta
+      property="og:title"
+      content="Skollwarynz | Software Engineer & Security Researcher"
+    />
+    <meta
+      property="og:description"
+      content="M.Sc. Cybersecurity Student @ UniTo. Low-level systems, offensive security, and formal verification showcase."
+    />
+    <meta
+      property="og:image"
+      content="https://skollwarynz.github.io/assets/pic.png"
+    />
+
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div class="page-container">
-      <!-- Header Section -->
+      <!-- HEADER PRINCIPALE -->
       <header class="page-header">
-        <h1>Software Engineer & Security Researcher</h1>
-        <p>Interactive Curriculum Vitae & Technical Knowledge Showcase.</p>
+        <h1>Software Engineer &amp; Security Researcher</h1>
+        <p>Interactive Curriculum Vitae &amp; Technical Knowledge Showcase.</p>
       </header>
 
       <hr class="divider" />
 
-      <!-- Bio / Profile Overview -->
-      <section class="hero-banner profile-layout">
-        <div class="profile-avatar">
-          <img
-            src="assets/pic.png"
-            alt="Profile Picture"
-            class="avatar-image"
-          />
-        </div>
+      <!-- HERO BANNER (Profilo + Avatar + Timeline Accademica) -->
+      <!-- HERO BANNER (Profilo + Avatar + Timeline Accademica) -->
+      <section class="hero-banner">
+        <div class="profile-layout">
+          <div class="profile-avatar">
+            <img
+              alt="Profile Picture"
+              src="assets/pic.png"
+              class="avatar-image"
+            />
+          </div>
 
-        <div class="profile-text">
-          <p class="hero-bio">
-            Passionate developer specializing in low-level systems, offensive
-            security, and formal verification. Explore the modules below to
-            review my open-source work, academic background, industry
-            certifications, and technical notes.
-          </p>
+          <div class="hero-bio">
+            <p>
+              Passionate developer specializing in low-level systems, offensive
+              security, and formal verification. Explore the modules below to
+              review my open-source work, academic background, industry
+              certifications, and technical notes.
+            </p>
+
+            <!-- DOWNLOAD CV LINK / BUTTON FOR RECRUITERS -->
+            <div class="cv-download-container">
+              <a href="assets/cv.pdf" target="_blank" class="cv-download-btn">
+                <span class="cv-icon">📄</span> Download Resume (PDF) &rarr;
+              </a>
+            </div>
+
+            <!-- TIMELINE ORIZZONTALE MINIMAL -->
+            <div class="academic-timeline-horiz">
+              <div class="timeline-track"></div>
+
+              <div class="timeline-nodes-grid">
+                <!-- TAPPA 1: CYBERCHALLENGE -->
+                <div class="timeline-step">
+                  <div class="node-dot"></div>
+                  <div class="node-info">
+                    <span class="step-status">COMPLETED</span>
+                    <strong>CyberChallenge.IT</strong>
+                    <em>National Training &amp; CTF</em>
+                  </div>
+                </div>
+
+                <!-- TAPPA 2: TRIENNALE -->
+                <div class="timeline-step">
+                  <div class="node-dot"></div>
+                  <div class="node-info">
+                    <span class="step-status">COMPLETED</span>
+                    <strong>B.Sc. Computer Science</strong>
+                    <em>Università di Torino</em>
+                  </div>
+                </div>
+
+                <!-- TAPPA 3: MAGISTRALE -->
+                <div class="timeline-step active-step">
+                  <div class="node-dot"></div>
+                  <div class="node-info">
+                    <span class="step-status status-active">IN PROGRESS</span>
+                    <strong>M.Sc. Cybersecurity</strong>
+                    <em>Università di Torino</em>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      <!-- Showcase Grid a Ferro di Cavallo -->
+      <!-- GRIGLIA NAVIGAZIONE (Layout Horseshoe/Showcase) -->
       <main class="horseshoe-grid">
-        <!-- Block 1: Projects -->
         <a href="projects.html" class="showcase-card card-1">
           <div>
+            <div class="card-top">
+              <span class="card-tag">Code & Labs</span>
+              <span class="card-icon">[01]</span>
+            </div>
             <h2>Projects</h2>
             <p>
-              Open-source tools, system utilities, security analyzers, and
-              software engineering repositories.
+              Formal verification tools, CTF infrastructure, and system
+              utilities.
             </p>
           </div>
           <div class="card-action">View Projects &rarr;</div>
         </a>
 
-        <!-- Block 2: Certificates -->
         <a href="certificates.html" class="showcase-card card-2">
           <div>
+            <div class="card-top">
+              <span class="card-tag">Badges & Credentials</span>
+              <span class="card-icon">[02]</span>
+            </div>
             <h2>Certificates</h2>
             <p>
-              Official industry credentials, cybersecurity badges, and
-              professional certifications.
+              CyberChallenge.IT badges, official credentials, and
+              certifications.
             </p>
           </div>
           <div class="card-action">View Certificates &rarr;</div>
         </a>
 
-        <!-- Block 3: Learning Courses -->
         <a href="courses.html" class="showcase-card card-3">
           <div>
+            <div class="card-top">
+              <span class="card-tag">Training</span>
+              <span class="card-icon">[03]</span>
+            </div>
             <h2>Learning Courses</h2>
             <p>
-              Specialized training, offensive security labs, university courses,
-              and active learning paths.
+              Offensive security labs, university coursework, and active
+              training paths.
             </p>
           </div>
           <div class="card-action">View Courses &rarr;</div>
         </a>
 
-        <!-- Block 4: Library -->
         <a href="library.html" class="showcase-card card-4">
           <div>
+            <div class="card-top">
+              <span class="card-tag">Knowledge Base</span>
+              <span class="card-icon">[04]</span>
+            </div>
             <h2>Library</h2>
             <p>
-              Technical papers, cheat sheets, code snippets, and theoretical
-              notes on computer science.
+              Theoretical notes on Compilers, Operating Systems, and Binary
+              Exploitation.
             </p>
           </div>
           <div class="card-action">Explore Library &rarr;</div>
         </a>
 
-        <!-- Block 5: Contacts -->
         <a href="contacts.html" class="showcase-card card-5">
           <div>
+            <div class="card-top">
+              <span class="card-tag">Reach Out</span>
+              <span class="card-icon">[05]</span>
+            </div>
             <h2>Contacts</h2>
             <p>
-              PGP key, email, LinkedIn, GitHub profile, and platform links
-              (HackTheBox, TryHackMe).
+              Email, LinkedIn, Codeberg, GitHub, and secure communication
+              channels.
             </p>
           </div>
           <div class="card-action">Get in Touch &rarr;</div>
